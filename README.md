@@ -17,7 +17,7 @@ Here are some ideas to get you started:
 
 - 📫 How to reach me **irene.huang.227q@gmail.com**
 
-- 👨‍💻 All of my projects are available at **[https://hreneee.github.io/](https://hreneee.github.io/)**
+- 👨‍💻 All of my projects are available at **[https://hreneee.github.io/portfolio](https://hreneee.github.io/portfolio)**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
